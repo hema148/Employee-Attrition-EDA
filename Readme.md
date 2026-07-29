@@ -156,7 +156,7 @@ Employee-Attrition-EDA/
 1. Clone the repository.
 
 ```bash
-git clone https://github.com/your-username/Employee-Attrition-EDA.git
+git clone https://github.com/hema148/Employee-Attrition-EDA.git
 ```
 
 2. Navigate to the project folder.
